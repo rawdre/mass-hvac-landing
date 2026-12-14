@@ -415,6 +415,278 @@ const translations = {
     termsOfService: "Termos de Servico",
     footerMain: "Heat pumps, mini-splits, reparo de AC, aquecimento, HVAC emergencial e manutencao para casas em Massachusetts.",
     footerCompliance: "Nota de compliance: licenca, seguro, registro, permissoes e linguagem Mass Save devem ser verificados antes do lancamento publico. Ventic HVAC nao e Mass Save e nao pode garantir aprovacao de incentivos."
+  },
+  ht: {
+    urgencyTitle: "Ou pa gen chofaj oswa AC?",
+    urgencyText: "Nou ka gen disponiblite pou reparasyon menm jodi a.",
+    urgencyCall: "Rele (978) 917-9397",
+    navServices: "Sèvis",
+    navRebates: "Rabè",
+    navBlog: "Blog",
+    navContact: "Kontak",
+    bookService: "Mande sèvis HVAC",
+    heroTitle: "HVAC pou kay ak enstalasyon heat pump nan Massachusetts",
+    v2HeroEyebrow: "Marlborough · MetroWest · Santral Massachusetts",
+    heroText: "Plis konfò, pi pwòp, pou kay nan Massachusetts. Heat pump, mini-split, reparasyon AC, reparasyon chofaj, ijans, plan antretyen, ak èd pou rabè Mass Save.",
+    freeDirection: "Resevwa gid HVAC mwen gratis",
+    heatPumpEstimate: "Mande yon estimasyon heat pump",
+    trustEpa: "Pare pou EPA 608",
+    trustLicensed: "Verifikasyon lisans ak asirans",
+    trustEstimates: "Estimasyon alekri",
+    trustMassSave: "Èd ak Mass Save",
+    emergencyTitle: "Pa gen chalè, pa gen AC, oswa yon pwoblèm ijan ak sistèm nan?",
+    emergencyText: "Di nou sa ki chanje epi si sistèm nan toujou ap mache. N ap evalye pwoblèm nan epi ofri w premye moman ki disponib pou reparasyon an.",
+    emergencyCta: "Mande èd ijans",
+    fleetEyebrow: "Yon ekip lokal ou ka fè konfyans",
+    fleetTitle: "Lè kamyonèt Ventic la rive, konfò a sou wout.",
+    fleetText: "Kamyon ki chaje ak tout materyèl, verifikasyon lisans ak asirans, ak enstalasyon pwòp e respektye nan Marlborough ak tout Santral Massachusetts.",
+    fleetTagHeating: "Chofaj",
+    fleetTagCooling: "Refwadisman",
+    fleetTagAirflow: "Sikilasyon lè",
+    fleetTagPerformance: "Pèfòmans",
+    fleetCta: "Mande yon randevou",
+    advisorTitle: "Konnen ki chemen HVAC ki pi bon pou ou anvan vizit la.",
+    advisorText: "ComfortFit AI ba w yon pre-evalyasyon klè: ki kalite sistèm ki gen plis chans mache pou ou, yon ide sou gwosè a, ki rabè ou ka jwenn, ak nivo bidjè a.",
+    advisorBadge: "Pre-konsepsyon gratis",
+    advisorCardTitle: "Yon kesyon alafwa. Pa gen gwo fòmilè long sou paj la.",
+    advisorDisclaimer: "Yon pwofesyonèl HVAC kalifye ap verifye gwosè final ekipman an ak Manual J, mezi sou plas, ak egzijans pèmi/lisans yo anvan enstalasyon an.",
+    modalTitle: "Resevwa gid HVAC ou",
+    close: "Fèmen",
+    stepGoal: "Ki pwoblèm ou vle rezoud?",
+    stepHome: "Ki kote kay la ye e ki gwosè li?",
+    stepSystem: "Ki sistèm ou genyen kounye a?",
+    stepComfort: "Ki pwoblèm konfò nou ta dwe konnen?",
+    back: "Retounen",
+    next: "Swivan",
+    getDirection: "Resevwa gid HVAC mwen",
+    servicesTitle: "Reparasyon AC ijans nan Marlborough, MA ak Santral Massachusetts",
+    servicesText: "Nou kòmanse ak dyagnostik pou repare anvan nou ranplase, nou fè enstalasyon pwòp, epi nou planifye heat pump pou vye kay, ti teren sere, livè frèt, ak papye rabè yo.",
+    serviceHeatPumps: "Heat Pump",
+    serviceHeatPumpsText: "Konsepsyon sistèm pou klima frèt, plan ranplasman, opsyon finansman, ak èd pou rabè.",
+    serviceMiniSplits: "Mini-Split",
+    serviceMiniSplitsText: "Konfò san kondui pou chanm, ekstansyon, biwo, sousòl, ak vye kay.",
+    serviceAcRepair: "Reparasyon AC",
+    serviceAcRepairText: "Dyagnostik pou sikilasyon lè, elektrisite, gaz refrijeran, tèmostat, ak pwoblèm pèfòmans.",
+    serviceHeatingRepair: "Reparasyon chofaj",
+    serviceHeatingRepairText: "Nou chèche pou kisa pa gen chalè, epi nou kowòdone ak lòt metye ki gen lisans lè travay la mande sa.",
+    serviceEmergency: "HVAC ijans",
+    serviceEmergencyText: "Evalyasyon rapid lè sistèm nan pann pandan gwo frèt, gwo chalè, oswa lè l sispann mache.",
+    serviceMaintenance: "Plan antretyen",
+    serviceMaintenanceText: "Antretyen chak sezon, randevou an priyorite, rapèl pou filt, ak tchèk sistèm ki dokimante.",
+    heatPumpTitle: "Mete heat pump san konfizyon sou rabè yo.",
+    heatPumpText: "Yon pwojè heat pump nan Massachusetts bezwen plis pase yon pri rapid pou ekipman. Bon plan an verifye gwosè a, kalite gaz oswa enèji ou itilize kounye a, kontwòl entegre yo, ki kote pou mete inite deyò a, travay elektrik la, ak règ rabè ki an vigè yo anvan enstalasyon an kòmanse.",
+    heatPumpLi1: "Opsyon pou tout kay la oswa yon pati nan kay la",
+    heatPumpLi2: "Plan sistèm ak kondui oswa san kondui",
+    heatPumpLi3: "Ekipman ki fèt pou klima frèt",
+    heatPumpLi4: "Revizyon pèmi ak travay metye ki gen lisans",
+    rebatesTitle: "Rabè Mass Save ka fè w ekonomize plizyè milye dola.",
+    rebatesText: "Rabè pou heat pump nan Massachusetts ka rive plizyè milye dola. Nou ede w chwazi ekipman ki kalifye, kontwòl, finansman, ak papye yo pou ou ka chèche chak dola ou gen dwa jwenn, san tèt chaje. Se administratè pwogram Mass Save yo ki toujou bay apwobasyon final la.",
+    rebatesCta: "Mande yon estimasyon ki pare pou rabè",
+    systemsTitle: "Sistèm premye klas ki chwazi selon kay la, pa selon pye kare sèlman.",
+    systemsText: "ComfortFit AI ede w wè ki direksyon pou pran. Yon pwofesyonèl HVAC kalifye ap verifye modèl final la, kapasite a, plan kondui yo, travay elektrik la, ak si ou kalifye pou rabè anvan enstalasyon an.",
+    maintenanceTitle: "Plan Climate Care",
+    maintenanceText: "Yon plan antretyen pou pwopriyetè ki pa vle sistèm yo pann sanzatann pandan premye gwo chalè oswa premye gwo frèt la.",
+    planVisit: "De vizit chak sezon",
+    planPriority: "Randevou an priyorite",
+    planFilter: "Rapèl pou filt",
+    planHistory: "Istorik ak foto",
+    bookingTitle: "Mande sèvis oswa yon estimasyon heat pump.",
+    bookingText: "Lè ou voye yon demann, sa pa konfime yon randevou. Nou revize chak demann anvan, epi n ap rele w pou fikse lè a.",
+    bookingExpect: "Di nou sa k ap pase ak ki lè ou disponib. Ekip nou an ap revize demann ou epi kontakte w pou konfime pi bon lè pou randevou a.",
+    bookingDiag: "Teknisyen nou an ap enspekte epi fè dyagnostik sistèm nan sou plas. N ap pale avè w sou nenpòt reparasyon nou rekòmande ak konbyen l ap koute anvan nou fè lòt travay.",
+    safetyText: "Si ou santi odè gaz, tande yon alam monoksid kabòn, wè lafimen, oswa ou panse gen yon dife elektrik, soti nan kay la epi rele 911 oswa liy ijans konpayi enèji ou an premye.",
+    officeTitle: "Biwo operasyon nan Massachusetts.",
+    officeText: "Se isit la sant ki voye teknisyen yo epi ki planifye sèvis HVAC pou kay, demann ComfortFit AI, estimasyon heat pump, evalyasyon reparasyon ijans, ak èd pou rabè Mass Save.",
+    googlePin: "Louvri pozisyon Google la",
+    blogPreviewTitle: "Sant aprantisaj HVAC pou pwopriyetè kay.",
+    blogPreviewText: "Premye seri atik yo pare: heat pump, mini-split, reparasyon AC, lè pa gen chalè, èd Mass Save, antretyen, ak kesyon HVAC pwopriyetè kay poze pi souvan.",
+    openBlogs: "Wè tout atik HVAC yo",
+    pricingClose: "Fèmen",
+    pricingBadge: "Èd sou pri",
+    pricingTitle: "Ou vle yon vrè pri anvan vizit la?",
+    pricingText: "Rele nou epi n ap ede w gen yon ide pi presi sou bidjè reparasyon an oswa heat pump la anvan nou voye yon teknisyen.",
+    pricingCall: "Rele pou pri",
+    pricingAdvisor: "Itilize ComfortFit AI",
+    blogHeroTitle: "Sant aprantisaj HVAC",
+    blogHeroText: "Repons klè sou heat pump, chofaj, refwadisman, rabè, ak antretyen: 31 gid ki ekri pou kay nan Massachusetts.",
+    articleBack: "Retounen nan tout atik yo",
+    articleCtaTitle: "Ou bezwen yon vrè direksyon pou sistèm ou?",
+    articleCtaText: "Itilize ComfortFit AI pou transfòme detay kay ou, foto, oswa plan kay la an yon rezime pre-estimasyon anvan premye vizit la.",
+    articleCtaButton: "Resevwa gid HVAC mwen gratis",
+    systemBadge1: "San kondui, pou klima frèt",
+    systemTitle1: "Sistèm tankou Mitsubishi Hyper-Heating",
+    systemText1: "Bon chwa pou vye kay, ekstansyon, chanm, biwo, ak konfò chanm pa chanm kote pa gen anpil kondui oswa kote li pa vo lapèn louvri mi yo.",
+    systemSmall1: "Sa pou pale: zòn ki trankil, kapasite nan livè, enstalasyon pwòp, konfò premye klas.",
+    systemBadge2: "Mini-split pou move tan",
+    systemTitle2: "Sistèm tankou Fujitsu / GENERAL XLTH",
+    systemText2: "Yon bon opsyon pou konpare pou kay ki ekspoze, kwen ki frèt, galata ki fini, ak espas kote chofaj nan tanperati ba enpòtan.",
+    systemSmall2: "Sa pou pale: pèfòmans nan frèt, drenaj plato baz la, fonksyònman ou ka konte sou li nan livè.",
+    systemBadge3: "Ak kondui, pou klima frèt",
+    systemTitle3: "Sistèm tankou Bosch IDS Ultra",
+    systemText3: "Vo lapèn egzamine lè kay la deja gen kondui ki ka sèvi epi pwopriyetè a vle konfò santral san li pa mete inite sou mi nan chak chanm.",
+    systemSmall3: "Sa pou pale: sikilasyon lè nan tout kay la, fonksyònman inverter, enspeksyon kondui, plan sekou.",
+    systemBadge4: "Kontak, efikasite wo",
+    systemTitle4: "Sistèm tankou Daikin Atmosphera / Fit",
+    systemText4: "Itil pou pwopriyetè ki vle ekipman modèn e efikas nan espas sere, pou yon sèl zòn, oswa pou amelyore konfò kèk pyès sèlman.",
+    systemSmall4: "Sa pou pale: konsepsyon kontak, nouvo jenerasyon gaz refrijeran, refwadisman ak chofaj efikas.",
+    systemNoteTitle: "Kijan nou rekòmande ekipman:",
+    systemNoteText: "Nou konpare opsyon heat pump san kondui, ak kondui, ibrid, ak pou tout kay la ak vrè kondisyon kay la: izolasyon, pwoblèm konfò, panno elektrik, enèji ou itilize kounye a, bidjè, ak egzijans Mass Save yo. Nou pa pwomèt yon gwosè egzak sou entènèt; chwa final ekipman an dwe verifye ak Manual J ak mezi sou plas.",
+    officeDetailsTitle: "Biwo operasyon",
+    officeDispatch: "Liy pou voye teknisyen",
+    officeEmail: "Imèl",
+    officeFocus: "Sèvis prensipal",
+    officeFocusText: "Heat pump, mini-split, reparasyon AC, reparasyon chofaj, HVAC ijans, plan antretyen.",
+    mapReady: "Pozisyon Google pare",
+    bookingName: "Non",
+    bookingPhone: "Telefòn",
+    bookingEmail: "Imèl",
+    bookingCity: "Vil",
+    bookingService: "Sèvis ou bezwen",
+    bookingChanged: "Kisa ki chanje?",
+    formPolicyLinks: "Li <a href=\"/privacy/\">Politik Konfidansyalite</a> nou an ak <a href=\"terms.html\">Kondisyon Sèvis</a> yo.",
+    requestService: "Mande sèvis HVAC",
+    bookingSending: "N ap voye demann ou an...",
+    bookingSuccess: "Mèsi! Demann ou an ale. N ap kontakte w byento.",
+    bookingError: "Gen yon bagay ki pa mache. Tanpri rele nou oswa ekri nou nan info@ventichvac.com.",
+    privacyPolicy: "Politik Konfidansyalite",
+    termsOfService: "Kondisyon Sèvis",
+    footerMain: "Heat pump, mini-split, reparasyon AC, reparasyon chofaj, HVAC ijans, ak antretyen pou kay nan Massachusetts."
+  },
+  zh: {
+    urgencyTitle: "没有暖气或空调？",
+    urgencyText: "今天可能还有当日维修时段。",
+    urgencyCall: "致电 (978) 917-9397",
+    navServices: "服务项目",
+    navRebates: "补贴返利",
+    navBlog: "博客",
+    navContact: "联系我们",
+    bookService: "预约 HVAC 服务",
+    heroTitle: "马萨诸塞州住宅 HVAC 与热泵安装",
+    v2HeroEyebrow: "Marlborough · MetroWest · 马萨诸塞州中部",
+    heroText: "为马萨诸塞州家庭带来更清洁的舒适。热泵、迷你分体空调、空调维修、供暖维修、紧急上门、保养计划，以及 Mass Save 补贴指导。",
+    freeDirection: "免费获取我的 HVAC 方案建议",
+    heatPumpEstimate: "获取热泵报价",
+    trustEpa: "EPA 608 资质",
+    trustLicensed: "执照与保险可查验",
+    trustEstimates: "书面报价",
+    trustMassSave: "Mass Save 补贴指导",
+    emergencyTitle: "没有暖气、没有空调，或系统出现紧急问题？",
+    emergencyText: "告诉我们发生了什么变化，以及系统是否仍在运行。我们会先评估问题，并为您安排最早可用的维修时段。",
+    emergencyCta: "申请紧急协助",
+    fleetEyebrow: "值得信赖的本地服务车队",
+    fleetTitle: "Ventic 服务车一到，舒适就在路上。",
+    fleetText: "车辆备货齐全，执照与保险可查验，在 Marlborough 及马萨诸塞州中部提供整洁、尊重您家的安装服务。",
+    fleetTagHeating: "供暖",
+    fleetTagCooling: "制冷",
+    fleetTagAirflow: "通风",
+    fleetTagPerformance: "性能",
+    fleetCta: "预约上门",
+    advisorTitle: "在销售上门前，先了解您可能适合的 HVAC 方案。",
+    advisorText: "ComfortFit AI 为房主提供一份清晰的预先评估：可能的系统方向、大致容量范围、补贴途径和预算档位。",
+    advisorBadge: "免费预先设计",
+    advisorCardTitle: "一次只问一个问题，页面上没有冗长表格。",
+    advisorDisclaimer: "最终设备容量将在安装前由合格的 HVAC 专业人员根据 Manual J 负荷计算、现场测量以及许可/执照要求进行核实。",
+    modalTitle: "获取您的 HVAC 方案建议",
+    close: "关闭",
+    stepGoal: "您想解决什么问题？",
+    stepHome: "房屋在哪里，面积多大？",
+    stepSystem: "您目前使用的是什么系统？",
+    stepComfort: "有哪些舒适度问题需要我们了解？",
+    back: "上一步",
+    next: "下一步",
+    getDirection: "获取我的 HVAC 方案建议",
+    servicesTitle: "Marlborough 及马萨诸塞州中部紧急空调维修",
+    servicesText: "维修优先的诊断、规范整洁的安装标准，以及针对老房子、狭小地块、严寒冬季和补贴文书的热泵规划。",
+    serviceHeatPumps: "热泵",
+    serviceHeatPumpsText: "寒冷气候系统设计、更换规划、分期付款选项和补贴指导。",
+    serviceMiniSplits: "迷你分体空调",
+    serviceMiniSplitsText: "无风管舒适方案，适用于卧室、扩建部分、办公室、地下室和老房子。",
+    serviceAcRepair: "空调维修",
+    serviceAcRepairText: "诊断风量、电气、制冷剂、温控器及性能等问题。",
+    serviceHeatingRepair: "供暖维修",
+    serviceHeatingRepairText: "排查不制热故障，并在需要时协调持证专业工种。",
+    serviceEmergency: "紧急 HVAC 服务",
+    serviceEmergencyText: "在寒潮、热浪或系统故障时，为突发停机提供紧急评估。",
+    serviceMaintenance: "保养计划",
+    serviceMaintenanceText: "季节性检修、优先排期、滤网更换提醒，以及有记录的系统检查。",
+    heatPumpTitle: "升级热泵，补贴不再让人头疼。",
+    heatPumpText: "马萨诸塞州的热泵项目不只是一份简单的设备报价。合理的方案会在开工前核查容量选型、现有燃料、联动控制、室外机位置、电气改造范围以及现行补贴规定。",
+    heatPumpLi1: "全屋及局部方案",
+    heatPumpLi2: "有风管与无风管系统规划",
+    heatPumpLi3: "寒冷气候设备匹配",
+    heatPumpLi4: "许可证及持证工种范围审核",
+    rebatesTitle: "Mass Save 补贴可为您节省数千美元。",
+    rebatesText: "马萨诸塞州的热泵补贴可达数千美元。我们帮您准备符合条件的设备、控制系统、分期付款和申请文件，让您争取到每一分应得的补贴，省去繁琐困扰。最终审批始终由 Mass Save 项目管理方决定。",
+    rebatesCta: "申请可用于补贴的报价",
+    systemsTitle: "高端系统按房屋实际情况匹配，而不是凭面积估算。",
+    systemsText: "ComfortFit AI 帮助缩小方案方向。安装前，由合格的 HVAC 专业人员核实最终型号、容量、风管方案、电气改造范围和补贴资格。",
+    maintenanceTitle: "气候关护计划",
+    maintenanceText: "为不希望在第一波热浪或寒潮中遭遇意外故障的房主准备的保养计划。",
+    planVisit: "每年两次季节性上门",
+    planPriority: "优先排期",
+    planFilter: "滤网更换提醒",
+    planHistory: "附照片的维护记录",
+    bookingTitle: "预约服务或获取热泵报价。",
+    bookingText: "提交申请并不代表预约已确认。我们会先审核每一份申请，再致电与您确定时间。",
+    bookingExpect: "告诉我们发生了什么情况以及您方便的时间。我们的团队会审核您的申请，并联系您确认最合适的预约时间。",
+    bookingDiag: "技术人员会在现场检查并诊断系统。任何建议的维修及相关费用都会在进行额外工作之前与您沟通。",
+    safetyText: "如果您闻到燃气味、听到一氧化碳警报、看到烟雾或怀疑有电气火灾，请先离开房屋，并拨打 911 或您所在公用事业公司的紧急热线。",
+    officeTitle: "马萨诸塞州运营办公室。",
+    officeText: "这里是我们的调度与规划中心，负责住宅 HVAC 服务、ComfortFit AI 咨询、热泵报价、紧急维修评估和 Mass Save 补贴指导。",
+    googlePin: "在 Google 地图中打开",
+    blogPreviewTitle: "HVAC 房主学习中心。",
+    blogPreviewText: "第一批文章已上线：热泵、迷你分体空调、空调维修、不制热排查、Mass Save 指导、保养，以及房主最常问的 HVAC 问题。",
+    openBlogs: "查看全部 HVAC 文章",
+    pricingClose: "关闭",
+    pricingBadge: "价格咨询",
+    pricingTitle: "想在上门前先知道真实价格？",
+    pricingText: "致电我们，在派技术人员之前，我们会先帮您缩小维修或热泵的大致预算范围。",
+    pricingCall: "致电询价",
+    pricingAdvisor: "使用 ComfortFit AI",
+    blogHeroTitle: "HVAC 学习中心",
+    blogHeroText: "关于热泵、供暖、制冷、补贴和保养的直白解答：31 篇专为马萨诸塞州家庭撰写的指南。",
+    articleBack: "返回全部文章",
+    articleCtaTitle: "需要真正可行的系统方案？",
+    articleCtaText: "使用 ComfortFit AI，在首次上门前将房屋信息、照片或图纸转化为一份预估摘要。",
+    articleCtaButton: "免费获取我的 HVAC 方案建议",
+    systemBadge1: "无风管寒冷气候型",
+    systemTitle1: "Mitsubishi Hyper-Heating 类系统",
+    systemText1: "非常适合老房子、扩建部分、卧室、办公室，以及风管有限或不值得为此拆墙的分房间舒适方案。",
+    systemSmall1: "重点话题：安静分区、冬季制热能力、整洁安装、高端舒适。",
+    systemBadge2: "极端天气迷你分体",
+    systemTitle2: "Fujitsu / GENERAL XLTH 类系统",
+    systemText2: "对于暴露在外的房屋、寒冷角落、已装修阁楼以及看重低温制热性能的空间，是值得比较的明智选择。",
+    systemSmall2: "重点话题：低温额定性能、底盘排水、冬季可靠运行。",
+    systemBadge3: "有风管寒冷气候型",
+    systemTitle3: "Bosch IDS Ultra 类系统",
+    systemText3: "如果房屋已有可用风管，且房主希望获得中央式舒适、又不想每个房间都装壁挂机，就值得考虑。",
+    systemSmall3: "重点话题：全屋气流、变频运行、风管检查、备用方案。",
+    systemBadge4: "紧凑高效型",
+    systemTitle4: "Daikin Atmosphera / Fit 类系统",
+    systemText4: "适合希望在狭小空间、单区域应用或局部舒适升级中选用高效现代设备的房主。",
+    systemSmall4: "重点话题：紧凑设计、新一代制冷剂、高效制冷与制热。",
+    systemNoteTitle: "我们如何推荐设备：",
+    systemNoteText: "我们会根据房屋实际的保温围护结构、舒适度问题、电箱容量、现有燃料、预算和 Mass Save 要求，比较无风管、有风管、混合以及全屋热泵方案。我们不会在网上承诺精确容量；最终设备选型应通过 Manual J 负荷计算和现场测量核实。",
+    officeDetailsTitle: "运营办公室",
+    officeDispatch: "调度热线",
+    officeEmail: "电子邮箱",
+    officeFocus: "服务重点",
+    officeFocusText: "热泵、迷你分体空调、空调维修、供暖维修、紧急 HVAC 服务、保养计划。",
+    mapReady: "Google 地图定位已就绪",
+    bookingName: "姓名",
+    bookingPhone: "电话",
+    bookingEmail: "电子邮箱",
+    bookingCity: "城市",
+    bookingService: "所需服务",
+    bookingChanged: "出现了什么变化？",
+    formPolicyLinks: "请阅读我们的<a href=\"/privacy/\">隐私政策</a>和<a href=\"terms.html\">服务条款</a>。",
+    requestService: "预约 HVAC 服务",
+    bookingSending: "正在提交您的申请……",
+    bookingSuccess: "谢谢！您的申请已提交，我们会尽快与您联系。",
+    bookingError: "出了点问题。请致电我们或发送邮件至 info@ventichvac.com。",
+    privacyPolicy: "隐私政策",
+    termsOfService: "服务条款",
+    footerMain: "为马萨诸塞州家庭提供热泵、迷你分体空调、空调维修、供暖维修、紧急 HVAC 服务和保养。"
   }
 };
 
@@ -423,8 +695,9 @@ function getLanguage() {
 }
 
 function applyLanguage(language) {
-  const dictionary = translations[language] || translations.en;
-  document.documentElement.lang = language === "pt" ? "pt-BR" : language === "es" ? "es-MX" : "en-US";
+  const dictionary = { ...translations.en, ...(translations[language] || {}) };
+  const htmlLang = { en: "en-US", es: "es-MX", pt: "pt-BR", ht: "ht", zh: "zh-Hans" };
+  document.documentElement.lang = htmlLang[language] || "en-US";
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const key = node.getAttribute("data-i18n");
     if (dictionary[key]) node.textContent = dictionary[key];
@@ -461,33 +734,12 @@ function injectHeaderControls() {
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
       </a>
     </div>
-    <div class="language-toggle" aria-label="Language selector">
-      <button type="button" data-lang="en" aria-label="English">
-        <svg class="flag-icon" viewBox="0 0 60 42" aria-hidden="true">
-          <rect width="60" height="42" fill="#b22234"/><path d="M0 5h60v4H0zm0 8h60v4H0zm0 8h60v4H0zm0 8h60v4H0zm0 8h60v4H0z" fill="#fff"/><rect width="28" height="22" fill="#3c3b6e"/><g fill="#fff"><circle cx="5" cy="4" r="1.2"/><circle cx="11" cy="4" r="1.2"/><circle cx="17" cy="4" r="1.2"/><circle cx="23" cy="4" r="1.2"/><circle cx="8" cy="9" r="1.2"/><circle cx="14" cy="9" r="1.2"/><circle cx="20" cy="9" r="1.2"/><circle cx="5" cy="14" r="1.2"/><circle cx="11" cy="14" r="1.2"/><circle cx="17" cy="14" r="1.2"/><circle cx="23" cy="14" r="1.2"/></g>
-        </svg>
-      </button>
-      <button type="button" data-lang="es" aria-label="Spanish">
-        <svg class="flag-icon" viewBox="0 0 60 42" aria-hidden="true">
-          <rect width="20" height="42" fill="#006847"/><rect x="20" width="20" height="42" fill="#fff"/><rect x="40" width="20" height="42" fill="#ce1126"/><circle cx="30" cy="21" r="5.5" fill="#b58a2a"/><circle cx="30" cy="21" r="3.2" fill="#5c8a3a"/>
-        </svg>
-      </button>
-      <button type="button" data-lang="pt" aria-label="Portuguese">
-        <svg class="flag-icon" viewBox="0 0 60 42" aria-hidden="true">
-          <rect width="60" height="42" fill="#009b3a"/><path d="M30 5 54 21 30 37 6 21z" fill="#ffdf00"/><circle cx="30" cy="21" r="9" fill="#002776"/><path d="M22 18c6 2 11 3 16 7" fill="none" stroke="#fff" stroke-width="2"/>
-        </svg>
-      </button>
-    </div>
+    <div class="language-menu"></div>
     <button class="theme-toggle" type="button" aria-label="Toggle dark or light mode">Light</button>
   `;
   header.insertBefore(controls, hamburger);
 
-  controls.querySelectorAll("[data-lang]").forEach((button) => {
-    button.addEventListener("click", () => {
-      applyLanguage(button.dataset.lang);
-      setActiveLanguage();
-    });
-  });
+  buildLanguageMenu(controls.querySelector(".language-menu"));
 
   controls.querySelector(".theme-toggle").addEventListener("click", (event) => {
     const current = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
@@ -496,10 +748,58 @@ function injectHeaderControls() {
   });
 }
 
+// Language picker: one button wearing the current language's flag; click it for the full list.
+const LANGUAGES = [
+  { code: "en", name: "English", short: "EN", html: "en-US", flag: '<rect width="60" height="42" fill="#b22234"/><path d="M0 5h60v4H0zm0 8h60v4H0zm0 8h60v4H0zm0 8h60v4H0zm0 8h60v4H0z" fill="#fff"/><rect width="28" height="22" fill="#3c3b6e"/><g fill="#fff"><circle cx="5" cy="4" r="1.2"/><circle cx="11" cy="4" r="1.2"/><circle cx="17" cy="4" r="1.2"/><circle cx="23" cy="4" r="1.2"/><circle cx="8" cy="9" r="1.2"/><circle cx="14" cy="9" r="1.2"/><circle cx="20" cy="9" r="1.2"/><circle cx="5" cy="14" r="1.2"/><circle cx="11" cy="14" r="1.2"/><circle cx="17" cy="14" r="1.2"/><circle cx="23" cy="14" r="1.2"/></g>' },
+  { code: "es", name: "Español", short: "ES", html: "es-MX", flag: '<rect width="20" height="42" fill="#006847"/><rect x="20" width="20" height="42" fill="#fff"/><rect x="40" width="20" height="42" fill="#ce1126"/><circle cx="30" cy="21" r="5.5" fill="#b58a2a"/><circle cx="30" cy="21" r="3.2" fill="#5c8a3a"/>' },
+  { code: "pt", name: "Português", short: "PT", html: "pt-BR", flag: '<rect width="60" height="42" fill="#009b3a"/><path d="M30 5 54 21 30 37 6 21z" fill="#ffdf00"/><circle cx="30" cy="21" r="9" fill="#002776"/><path d="M22 18c6 2 11 3 16 7" fill="none" stroke="#fff" stroke-width="2"/>' },
+  { code: "ht", name: "Kreyòl ayisyen", short: "KR", html: "ht", flag: '<rect width="60" height="21" fill="#00209f"/><rect y="21" width="60" height="21" fill="#d21034"/><rect x="21" y="13" width="18" height="16" fill="#fff"/><path d="M30 16v8" stroke="#016a16" stroke-width="2"/><path d="M25 26h10" stroke="#016a16" stroke-width="2"/>' },
+  { code: "zh", name: "中文", short: "中文", html: "zh-Hans", flag: '<rect width="60" height="42" fill="#de2910"/><path fill="#ffde00" d="m10 5 1.8 5.4h5.7l-4.6 3.4 1.8 5.4-4.7-3.3-4.6 3.3 1.8-5.4-4.6-3.4h5.7z"/><g fill="#ffde00"><circle cx="20" cy="4" r="1.3"/><circle cx="24" cy="8" r="1.3"/><circle cx="24" cy="13" r="1.3"/><circle cx="20" cy="17" r="1.3"/></g>' },
+].filter((l) => l.code === "en" || translations[l.code]);
+
+function flagSvg(lang) {
+  return `<svg class="flag-icon" viewBox="0 0 60 42" aria-hidden="true">${lang.flag}</svg>`;
+}
+
+function buildLanguageMenu(menu) {
+  if (!menu) return;
+  menu.innerHTML = `
+    <button type="button" class="language-current" aria-haspopup="listbox" aria-expanded="false" aria-label="Choose language"></button>
+    <ul class="language-list" role="listbox" aria-label="Languages">
+      ${LANGUAGES.map((l) => `<li><button type="button" role="option" data-lang="${l.code}" lang="${l.html}">${flagSvg(l)}<span>${l.name}</span></button></li>`).join("")}
+    </ul>`;
+  const current = menu.querySelector(".language-current");
+  const setOpen = (open) => {
+    menu.classList.toggle("is-open", open);
+    current.setAttribute("aria-expanded", String(open));
+  };
+  current.addEventListener("click", (event) => {
+    event.stopPropagation();
+    setOpen(!menu.classList.contains("is-open"));
+  });
+  menu.querySelectorAll("[data-lang]").forEach((button) => {
+    button.addEventListener("click", () => {
+      applyLanguage(button.dataset.lang);
+      setActiveLanguage();
+      setOpen(false);
+      current.focus();
+    });
+  });
+  document.addEventListener("click", (event) => { if (!menu.contains(event.target)) setOpen(false); });
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && menu.classList.contains("is-open")) { setOpen(false); current.focus(); } });
+}
+
 function setActiveLanguage() {
   const language = getLanguage();
-  document.querySelectorAll("[data-lang]").forEach((button) => {
-    button.classList.toggle("is-active", button.dataset.lang === language);
+  const lang = LANGUAGES.find((l) => l.code === language) || LANGUAGES[0];
+  document.querySelectorAll(".language-current").forEach((button) => {
+    button.innerHTML = `${flagSvg(lang)}<span class="language-code">${lang.short}</span><svg class="language-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    button.setAttribute("aria-label", `Language: ${lang.name}. Choose language`);
+  });
+  document.querySelectorAll(".language-list [data-lang]").forEach((button) => {
+    const on = button.dataset.lang === language;
+    button.classList.toggle("is-active", on);
+    button.setAttribute("aria-selected", String(on));
   });
 }
 

@@ -2549,3 +2549,119 @@ textarea {
     display: none;
   }
 }
+
+/* Language picker: one button wearing the current flag, the rest in a menu (Dec 2026) */
+.language-menu {
+  position: relative;
+}
+
+.language-current {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 42px;
+  padding: 0 12px 0 10px;
+  color: var(--navy);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.language-current:hover,
+.language-menu.is-open .language-current {
+  background: var(--paper);
+  box-shadow: 0 8px 18px rgba(11, 31, 51, 0.12);
+}
+
+.language-caret {
+  width: 10px;
+  height: 7px;
+  opacity: 0.6;
+  transition: transform 0.18s ease;
+}
+
+.language-menu.is-open .language-caret {
+  transform: rotate(180deg);
+}
+
+.language-list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  min-width: 200px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(11, 31, 51, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s;
+}
+
+.language-menu.is-open .language-list {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.language-list button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 9px 12px;
+  color: var(--navy);
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.language-list button:hover,
+.language-list button:focus-visible {
+  background: rgba(11, 31, 51, 0.06);
+}
+
+.language-list button.is-active {
+  font-weight: 800;
+}
+
+.language-list button.is-active::after {
+  content: "✓";
+  margin-left: auto;
+  color: var(--red);
+}
+
+:root[data-theme="dark"] .language-current {
+  background: var(--paper);
+}
+
+:root[data-theme="dark"] .language-list button:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+@media (max-width: 760px) {
+  .language-current {
+    height: 34px;
+    padding: 0 9px 0 8px;
+    gap: 5px;
+  }
+
+  .language-current .language-code {
+    display: none;
+  }
+}

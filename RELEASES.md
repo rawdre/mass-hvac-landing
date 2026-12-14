@@ -2,6 +2,12 @@
 
 This file records production releases for the public Ventic HVAC website. Every release is also marked with a matching Git tag, allowing a safe rollback to a known version.
 
+## v2.3.0 - 2026-12-14
+
+- Homepage hero video now plays forward once and rests on the technician at the front door (`assets/v2/hero-arrive.mp4`, the first 8 s of the old clip). The old `hero-loop.mp4` was a forward-then-reverse "boomerang", so the technician walked backwards away from the door; it is kept in the repo but no longer used.
+- Language picker is now one button wearing the current language's flag (US flag for English) that opens a menu, instead of three flags side by side.
+- Added Haitian Creole (Kreyòl ayisyen) and Simplified Chinese (中文). The SMS consent labels and the compliance footer stay in English for these two (legal text); any missing string falls back to English.
+
 ## v2.2.0 - 2026-11-18
 
 - Homepage: "Join our newsletter" signup above the footer, matching comeketocatering.com (email + optional consent checkbox + honeypot). Signups + consent records (time, page, consent text) saved via Supabase RPC `ventic_email_optin` into `ventic_email_consents` (insert-only for the public key); CSP connect-src updated. Light and dark mode styled in `styles-v2.css`.
