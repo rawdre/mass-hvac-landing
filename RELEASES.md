@@ -2,6 +2,11 @@
 
 This file records production releases for the public Ventic HVAC website. Every release is also marked with a matching Git tag, allowing a safe rollback to a known version.
 
+## v2.3.2 - 2026-12-17
+
+- Fonts now match Ventic's social media Brand Kit (Rhonna's request): **League Spartan** for headings and **Montserrat** for body text, on the homepage, Learning Center, articles, Privacy and Terms. Replaces Fraunces (serif headings) and Inter. Both fonts are self-hosted in `assets/fonts/` (variable woff2, Latin + Latin Extended, SIL Open Font License, licence files included).
+- Heading weights raised to suit the new font (main headings 700, smaller display text 600), and section sub-headings (h3) now use League Spartan too. The old Fraunces/Inter files stay in the repo, unused.
+
 ## v2.3.1 - 2026-12-17
 
 - New homepage hero video: a technician working on an outdoor unit in the snow (`assets/v2/hero-tech-snow.mp4`, made in Higgsfield). It loops continuously with a 1.5 s blend at the seam, so there is no pause, no rewind and no jump. Replaces the more cinematic van-and-front-door clip, which played once and froze.

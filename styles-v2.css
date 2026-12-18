@@ -3,20 +3,41 @@
    Loaded after styles.css on index.html only. Scoped to body.v2.
    ========================================================= */
 
+/* Brand Kit fonts (Rhonna, 2026-12-17): League Spartan for headings, Montserrat for body text. Self-hosted, SIL OFL. */
 @font-face {
-  font-family: "Fraunces";
-  src: url("assets/fonts/fraunces-var.woff2") format("woff2");
-  font-weight: 300 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "InterVar";
-  src: url("assets/fonts/inter-var.woff2") format("woff2");
+  font-family: "League Spartan";
+  src: url("assets/fonts/league-spartan-var-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "League Spartan";
+  src: url("assets/fonts/league-spartan-var-latin-ext.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("assets/fonts/montserrat-var-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("assets/fonts/montserrat-var-latin-ext.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 :root {
@@ -36,8 +57,8 @@
   --v-on-dark: #f4f1ea;
   --v-on-dark-muted: rgba(244, 241, 234, 0.72);
 
-  --v-font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --v-font-body: "InterVar", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --v-font-display: "League Spartan", "Montserrat", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --v-font-body: "Montserrat", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --v-radius-lg: 28px;
   --v-radius-md: 18px;
@@ -77,8 +98,7 @@ body.v2::after {
 .v2 h1,
 .v2 h2 {
   font-family: var(--v-font-display);
-  font-optical-sizing: auto;
-  font-weight: 480;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--v-ink);
 }
@@ -90,7 +110,7 @@ body.v2::after {
 }
 
 .v2 h3 {
-  font-family: var(--v-font-body);
+  font-family: var(--v-font-display);
   font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--v-ink);
@@ -205,7 +225,7 @@ body.v2::after {
 
 .v2 .brand strong {
   font-family: var(--v-font-display);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 19px;
   letter-spacing: -0.01em;
 }
@@ -305,7 +325,7 @@ body.v2::after {
   color: #fff;
   font-size: clamp(42px, 5.1vw, 78px);
   line-height: 1;
-  font-weight: 440;
+  font-weight: 700;
   text-wrap: balance;
 }
 
@@ -571,7 +591,7 @@ body.v2::after {
 .v2 .advisor-card strong {
   color: #fff;
   font-family: var(--v-font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 26px;
   line-height: 1.15;
 }
@@ -690,7 +710,7 @@ body.v2::after {
 .v2 .service-grid.bento article:last-child h3 {
   align-self: end;
   font-family: var(--v-font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 30px;
 }
 
@@ -717,7 +737,7 @@ body.v2::after {
 
 .v2 .service-grid.bento article:first-child h3 {
   font-family: var(--v-font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 32px;
 }
 
@@ -775,7 +795,7 @@ body.v2::after {
 .v2 .split-section .info-panel h3 {
   color: #fff;
   font-family: var(--v-font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 26px;
 }
 
@@ -943,7 +963,7 @@ body.v2::after {
 
 .v2 .blog-preview-grid strong {
   font-family: var(--v-font-display);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 22px;
   line-height: 1.2;
 }
@@ -987,7 +1007,7 @@ body.v2::after {
 
 .v2 .pricing-popup strong {
   font-family: var(--v-font-display);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* ---------- Footer ---------- */
