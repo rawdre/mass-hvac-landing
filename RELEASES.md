@@ -2,6 +2,11 @@
 
 This file records production releases for the public Ventic HVAC website. Every release is also marked with a matching Git tag, allowing a safe rollback to a known version.
 
+## v2.3.1 - 2026-12-17
+
+- New homepage hero video: a technician working on an outdoor unit in the snow (`assets/v2/hero-tech-snow.mp4`, made in Higgsfield). It loops continuously with a 1.5 s blend at the seam, so there is no pause, no rewind and no jump. Replaces the more cinematic van-and-front-door clip, which played once and froze.
+- The still image shown while the video loads is now the first frame of the new clip (`hero-tech-snow.webp/.jpg`), so the fade-in no longer swaps scenes. The old `hero-arrive.mp4`, `hero-loop.mp4` and `hero-van-dusk` images stay in the repo for rollback.
+
 ## v2.3.0 - 2026-12-14
 
 - Homepage hero video now plays forward once and rests on the technician at the front door (`assets/v2/hero-arrive.mp4`, the first 8 s of the old clip). The old `hero-loop.mp4` was a forward-then-reverse "boomerang", so the technician walked backwards away from the door; it is kept in the repo but no longer used.
